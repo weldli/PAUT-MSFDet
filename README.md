@@ -1,2 +1,4 @@
 # PAUT-MSFDet
-This is the official code repository for the paper “PAUT-MSFDet: A Multi-scale Spatial–Frequency Enhanced Detector for Industrial PAUT Weld Defect Detection with a Real-world Dataset.”
+Official implementation of **PAUT-MSFDet: A Multi-scale Spatial–Frequency Enhanced Detector for Industrial PAUT Weld Defect Detection with a Real-world Dataset**. The code will be released upon acceptance.
+
+
